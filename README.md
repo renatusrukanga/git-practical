@@ -1,0 +1,1 @@
+"my second Git project"
